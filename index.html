@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pizzainn</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="navbar">
+
+            <div class="imagelogo">
+
+                <a href="#" <i class="fa-solid fa-pizza-slice fa-spin"></i></a>
+                <a href="#">Pizza <strong>Inn</strong></a>
+
+            </div>
+            <div class="lis">
+
+                <a href="#">About</a>
+                <a href="#">Dishes</a>
+                <a href="#">Contact</a>
+                <a href="#">Others</a>
+
+            </div>
+
+            <a href="#car"> <button>Order</button></a>
+
+        </div>
+    </nav>
+
+
+    <div class="hero-image" id="Home">
+        <div class="hero-text">
+            <h1>Rongai Pizza Inn😜😜🍕</h1>
+            <p><em>We offer the best Pizza's just for you. We have a list of them listed below</em></p>
+            <a href="#car">
+                <button id="btn">Order</button>
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="car" id="car">
+
+            <div class="zz">
+                <div class="one">
+                     <h3>Barbecue Chicken - KES 800</h3>
+
+                    <img src="images/Barbecue Chicken.jpg" alt="Barbecue Chicken">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                    <p><button onclick="addToCart('Barbecue Chicken', '800')">Order</button></p>
+
+                </div>
+
+
+
+                <div class="one">
+                    <h2>Hawaiian Chicken-kes 400</h2>
+                    <img src="images/Hawaiian Chicken,.jpg" alt="Hawaiian Chicken">
+                   
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                    <p><button onclick="addToCart('Hawaiian Chicken,', '400')">Order</button></p>
+                </div>
+
+                <div class="one">
+                    <h2>Hawaiian Chicken-kes 700</h2>
+                    <img src="images/Creamy Mushroom Chicken.jpg" alt=" Creamy Mushroom Chicken">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                    <p><button onclick="addToCart(' Creamy Mushroom Chicken', '700')">Order</button></p>
+                </div>
+            </div>
+            <div class="aaa">
+                <div class="one">
+                    <h2>Peri-Peri Chicken-kes 500</h2>
+                    <img src="images/Peri-Peri Chicken.jpg" alt="Peri-Peri Chicken">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                    <p><button onclick="addToCart(' Peri-Peri Chicken' ,'500')">Order</button></p>
+                </div>
+
+
+
+                <div class="one">
+                    <h2>Chicken Macon BBQ-kes 950</h2>
+                    <img src="images/Chicken Macon BBQ,.jpg" alt="Chicken Macon BBQ,">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                    <p><button onclick="addToCart('Chicken Macon BBQ,', '950')">Order</button></p>
+                </div>
+
+                <div class="one">
+                    <h2>Cheeseburger Pizza,-kes 600</h2>
+                    <img src="images/Cheeseburger Pizza,.jpg" alt="Cheeseburger Pizza,">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="1" value="1">
+                    <p><button onclick="addToCart('Cheeseburger Pizza,', '600')">Order</button></p>
+                </div>
+
+            </div>
+
+
+
+
+
+
+        </div>
+        <div class="cart">
+
+            <h2>🛒 Cart</h2>
+            <ul id="cart"></ul>
+            <p id="total">Total: KES 0</p>
+
+            <button id="clear-btn" onclick="clearCart()">Clear Cart</button>
+
+
+
+        </div>
+
+
+        <script src="script.js"></script>
+</body>
+
+</html>
