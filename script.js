@@ -16,5 +16,5 @@
       document.getElementById('cart').innerHTML = '';
       total = 0;
       document.getElementById('total').textContent = 'Total: KES 0';
-    }
+    }g
 
